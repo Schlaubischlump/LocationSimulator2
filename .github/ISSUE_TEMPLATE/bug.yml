@@ -1,6 +1,7 @@
 name: Bug Report
 title: "[BUG] - [Short description of the bug]"
-description: Create a report to help us improve.
+description: Report a reproducible bug.
+type: "Bug"
 labels: ["bug"]
 body:
   - type: markdown
@@ -13,7 +14,7 @@ body:
   - type: textarea
     attributes:
       label: Describe the bug
-      description: A clear and concise description of what the bug is.
+      description: A clear and concise description of what the bug is, including any error messages.
     validations:
       required: true
   - type: textarea
