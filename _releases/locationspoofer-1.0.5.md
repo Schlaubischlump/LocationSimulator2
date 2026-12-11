@@ -6,5 +6,4 @@ download_url: https://github.com/Schlaubischlump/LocationSpoofer-App/releases/do
 ---
 
 - Navigation now maintains consistent speed across waypoints.
-- Includes iDevice 0.1.68, the latest version from the linked fork.
 - Bug fixes and stability improvements.
