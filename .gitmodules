@@ -1,3 +1,6 @@
 [submodule "LocationSimulator2-Localization"]
 	path = LocationSimulator2-Localization
 	url = https://github.com/Schlaubischlump/LocationSimulator2-Localization.git
+[submodule "LocationSimulator2-Help"]
+	path = LocationSimulator2-Help
+	url = https://github.com/Schlaubischlump/LocationSimulator2-Help.git
